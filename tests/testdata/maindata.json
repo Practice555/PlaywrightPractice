@@ -5,6 +5,7 @@
     "logoName": "GREENKART",
     "errorAlert" : "Please accept Terms & Conditions - Required",
     "thankyouMsg": "Thank you, your order has been placed successfully",
-    "flightpagetitle" : "QAClickJet - Flight Booking for Domestic and International, Cheap Air Tickets"
+    "flightpagetitle" : "QAClickJet - Flight Booking for Domestic and International, Cheap Air Tickets",
+    "testing":"Test"
 
 }
