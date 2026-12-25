@@ -1,0 +1,10 @@
+
+{
+    "url" : "https://rahulshettyacademy.com/seleniumPractise/#/",
+    "items" : ["Brocolli - 1 Kg","Tomato - 1 Kg","Potato - 1 Kg","Walnuts - 1/4 Kg"],
+    "logoName": "GREENKART",
+    "errorAlert" : "Please accept Terms & Conditions - Required",
+    "thankyouMsg": "Thank you, your order has been placed successfully",
+    "flightpagetitle" : "QAClickJet - Flight Booking for Domestic and International, Cheap Air Tickets"
+
+}
