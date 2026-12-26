@@ -4,7 +4,7 @@ const {EventaLogin} = require("./utils/EventaLogin.spce.js")
 
 customtest("Practicing fixtures",async({authenticatedPage,bookingAPI})=>{
     await authenticatedPage.locator('[id="nav-home"]').click()
-    //console.log(bookingAPI)
+    console.log(bookingAPI)
     const EventUtils = new EventaLogin()
     await EventUtils.BookEvent(authenticatedPage)
     await expect(authenticatedPage.getByText("Booking Confirmed! 🎉")).toBeVisible()
@@ -13,10 +13,10 @@ customtest("Practicing fixtures",async({authenticatedPage,bookingAPI})=>{
 
 })
 
-customtest("Practicing fixtures",async({bookingAPI})=>{
+//customtest("Practicing fixtures",async({bookingAPI})=>{
     //await authenticatedPage.locator('[id="nav-home"]').click()
-    console.log(bookingAPI)
-})
+//    console.log(bookingAPI)
+//})
 
 //customtest("Add new event",async({authenticatedPage,createEvent})=>{
     //console.log(createEvent)
